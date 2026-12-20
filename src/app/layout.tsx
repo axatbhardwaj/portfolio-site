@@ -25,14 +25,14 @@ export const metadata: Metadata = {
     default: "Axat Bhardwaj",
     template: "%s | Axat Bhardwaj",
   },
-  description: "Engineering @ defi.com | Backend and Smart contracts",
+  description: "Engineering Lead · Founding Team @ defi.com",
   icons: {
     icon: "/favicon.ico",
     apple: "/apple-touch-icon.png",
   },
   openGraph: {
     title: "Axat Bhardwaj",
-    description: "Engineering @ defi.com | Backend and Smart contracts",
+    description: "Engineering Lead · Founding Team @ defi.com",
     url: "https://axatbhardwaj.eth.limo",
     siteName: "Axat Bhardwaj",
     locale: "en_US",
