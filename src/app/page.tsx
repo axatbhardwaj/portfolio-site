@@ -36,10 +36,10 @@ const skills = [
 const work: WorkItem[] = [
   {
     company: "defi.com",
-    role: "Full-Stack Engineer · Founding Team",
+    role: "Engineering Lead · Founding Team",
     period: "feb 2026 - present",
     description:
-      "Built defi.com’s multichain wallet core and established its frontend, Rust backend, Azure infrastructure, and AI-assisted engineering systems from scratch.",
+      "Leads engineering direction, technical planning and delivery priorities. Built defi.com’s multichain wallet core and established its frontend, Rust backend, Azure infrastructure, and AI-assisted engineering systems from scratch.",
     href: "https://defi.com/",
   },
   {
@@ -89,7 +89,7 @@ export default function HomePage() {
         <div className="min-w-0">
           <h1 className="text-[28px]">Axat Bhardwaj</h1>
           <p className="mt-3 text-fg-muted">
-            Engineering @{" "}
+            Engineering Lead · Founding Team @{" "}
             <a
               href="https://defi.com/"
               target="_blank"
@@ -98,7 +98,6 @@ export default function HomePage() {
             >
               defi.com
             </a>
-            {" "}| Backend and Smart contracts
           </p>
           <p className="mt-3 text-fg-muted">
             5+ years building web3 products and backend systems, and 2+ years
