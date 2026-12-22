@@ -98,6 +98,10 @@ export default function HomePage() {
             >
               defi.com
             </a>
+            <br />
+            Building identity-first finance.
+            <br />
+            Web3, cryptography and too many AI agents.
           </p>
           <p className="mt-3 text-fg-muted">
             5+ years building web3 products and backend systems, and 2+ years
