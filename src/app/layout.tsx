@@ -19,20 +19,23 @@ const geistMono = Geist_Mono({
   adjustFontFallback: false,
 })
 
+const bio =
+  "Engineering Lead @ defi.com. Building identity-first finance. Web3, cryptography and too many AI agents."
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://axatbhardwaj.eth.limo"),
   title: {
     default: "Axat Bhardwaj",
     template: "%s | Axat Bhardwaj",
   },
-  description: "Engineering Lead @ defi.com",
+  description: bio,
   icons: {
     icon: "/favicon.ico",
     apple: "/apple-touch-icon.png",
   },
   openGraph: {
     title: "Axat Bhardwaj",
-    description: "Engineering Lead @ defi.com",
+    description: bio,
     url: "https://axatbhardwaj.eth.limo",
     siteName: "Axat Bhardwaj",
     locale: "en_US",
