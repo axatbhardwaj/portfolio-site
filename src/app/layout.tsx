@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
 })
 
 const bio =
-  "Engineering Lead @ defi.com. Building identity-first finance. Web3, cryptography and too many AI agents."
+  "Engineering Lead @ defi.com. Blockchain, cryptography and too many AI agents."
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://axatbhardwaj.eth.limo"),
