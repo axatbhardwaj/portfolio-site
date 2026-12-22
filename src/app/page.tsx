@@ -89,7 +89,7 @@ export default function HomePage() {
         <div className="min-w-0">
           <h1 className="text-[28px]">Axat Bhardwaj</h1>
           <p className="mt-3 text-fg-muted">
-            Engineering Lead · Founding Team @{" "}
+            Engineering Lead @{" "}
             <a
               href="https://defi.com/"
               target="_blank"
