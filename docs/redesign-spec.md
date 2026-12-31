@@ -51,8 +51,8 @@ Transitions: `color 150ms` on links. Nothing else.
   `/resume.pdf` in a new tab. No logo, no `.eth` subtitle.
 - Main: page content.
 - Footer: 1px rule, then one row of text links: github, x, linkedin, email,
-  cal.com. `--fg-dim`, hover white. Nothing else. Replaces the home-page links
-  section.
+  Book a 30-minute call on X (sign-in required).
+  `--fg-dim`, hover white. Nothing else. Replaces the home-page links section.
 - Keep `@vercel/analytics`.
 
 ### Home `/`

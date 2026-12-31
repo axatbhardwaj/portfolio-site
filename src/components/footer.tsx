@@ -3,7 +3,10 @@ const links = [
   { label: "x", href: "https://x.com/axatbhardwaj" },
   { label: "linkedin", href: "https://www.linkedin.com/in/axatbhardwaj" },
   { label: "email", href: "mailto:axatbhardwaj@gmail.com" },
-  { label: "cal.com", href: "https://cal.com/axatbhardwaj" },
+  {
+    label: "Book a 30-minute call on X (sign-in required)",
+    href: "https://call.x.com/book/pq4txq-P64wgrOQ0b1N",
+  },
 ]
 
 export function Footer() {
