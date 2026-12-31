@@ -50,9 +50,8 @@ Transitions: `color 150ms` on links. Nothing else.
   Text only. Active route white, others `--fg-dim`, hover white. Resume opens
   `/resume.pdf` in a new tab. No logo, no `.eth` subtitle.
 - Main: page content.
-- Footer: 1px rule, then one row of text links: github, x, linkedin, email,
-  cal.com. `--fg-dim`, hover white. Nothing else. Replaces the home-page links
-  section.
+- Footer: 1px rule, then one row of text links: github, x, linkedin, email.
+  `--fg-dim`, hover white. Nothing else. Replaces the home-page links section.
 - Keep `@vercel/analytics`.
 
 ### Home `/`
